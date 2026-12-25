@@ -1,0 +1,3 @@
+# Optional: enables the dark-themed live terminal table and progress bar.
+# netrecon.py falls back gracefully to plain-text output if rich is not installed.
+rich>=13.0.0
